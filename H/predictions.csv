@@ -1,0 +1,9 @@
+task,input,truth,prediction,correct
+single,2-114280-A-0.wav,dog,dog,True
+single,3-136288-A-0.wav,dog,rain,False
+single,2-101676-A-10.wav,rain,rain,True
+single,3-132852-A-10.wav,rain,rain,True
+sequence,2-114280-A-0.wav + 2-101676-A-10.wav,dog rain,dog rain,True
+sequence,2-101676-A-10.wav + 2-114280-A-0.wav,rain dog,rain dog,True
+sequence,3-136288-A-0.wav + 3-132852-A-10.wav,dog rain,rain rain,False
+sequence,3-132852-A-10.wav + 3-136288-A-0.wav,rain dog,rain rain,False

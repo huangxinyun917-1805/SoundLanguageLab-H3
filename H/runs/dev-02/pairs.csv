@@ -1,0 +1,7 @@
+pair,a,b,event_a,event_b,single_ok,free_ab,free_ba,free_ok,ab_hits,ba_hits,votes,status
+C1,148932,56270,can_opening,drinking_sipping,True,,,False,1,1,can_opening drinking_sipping can_opening drinking_sipping,always_letter_A
+C2,179836,243036,can_opening,drinking_sipping,True,drinking_sipping,,False,2,2,can_opening can_opening drinking_sipping drinking_sipping,pass
+P1,108451,56270,pouring_water,drinking_sipping,True,drinking_sipping pouring_water,pouring_water,False,2,2,pouring_water pouring_water drinking_sipping drinking_sipping,pass
+P2,145719,243036,pouring_water,drinking_sipping,True,drinking_sipping pouring_water,pouring_water,False,2,1,pouring_water pouring_water pouring_water drinking_sipping,mixed
+F1,236299,133977,can_opening,drinking_sipping,False,,,False,2,0,can_opening can_opening can_opening can_opening,always_can_opening
+N1,100032,181132,dog,bird,True,bird dog,bird dog,True,2,2,dog dog bird bird,pass

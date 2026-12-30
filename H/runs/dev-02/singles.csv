@@ -1,0 +1,12 @@
+source_id,label,correct,trials,stable,seconds
+148932,can_opening,3,3,True,0.44
+179836,can_opening,3,3,True,2.04
+236299,can_opening,3,3,True,1.5
+56270,drinking_sipping,3,3,True,2.98
+133977,drinking_sipping,1,3,False,1.12
+243036,drinking_sipping,3,3,True,3.1
+108451,pouring_water,3,3,True,5.12
+145719,pouring_water,3,3,True,5.06
+205589,pouring_water,3,3,True,4.94
+100032,dog,2,2,True,0.52
+181132,bird,2,2,True,1.6

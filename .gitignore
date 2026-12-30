@@ -1,0 +1,11 @@
+H/data/
+__pycache__/
+*.py[cod]
+*.wav
+*.safetensors
+*.onnx
+*.log
+*.zip
+.env*
+.venv*/
+.vscode/

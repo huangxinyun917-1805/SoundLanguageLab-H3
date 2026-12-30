@@ -1,0 +1,5 @@
+event1,event2,first_option_1,first_option_2,stable
+drinking_sipping,pouring_water,pouring_water,pouring_water,True
+can_opening,pouring_water,can_opening,pouring_water,False
+bird,dog,bird,bird,True
+can_opening,drinking_sipping,can_opening,can_opening,True

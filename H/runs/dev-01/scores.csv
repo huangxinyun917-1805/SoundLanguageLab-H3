@@ -1,0 +1,10 @@
+source_id,category,first_sentence,keyword_hit,target_A,target_B,target_C,correct,status
+148932,can_opening,"ah, that's a ""crack"" sound",False,can_opening,can_opening,can_opening,3,stable_correct
+179836,can_opening,"ah, i hear a ""crack"" sound",False,can_opening,can_opening,can_opening,3,stable_correct
+236299,can_opening,a whip crack,False,can_opening,can_opening,can_opening,3,stable_correct
+56270,drinking_sipping,"ah, i hear a burp",False,drinking_sipping,drinking_sipping,drinking_sipping,3,stable_correct
+133977,drinking_sipping,i hear a beep,False,pouring_water,drinking_sipping,can_opening,1,unstable
+243036,drinking_sipping,"i hear a sound labeled as ""gargling""",False,drinking_sipping,drinking_sipping,drinking_sipping,3,stable_correct
+108451,pouring_water,"the sound is ""pouring""",True,pouring_water,pouring_water,pouring_water,3,stable_correct
+145719,pouring_water,pouring sound,True,pouring_water,pouring_water,pouring_water,3,stable_correct
+205589,pouring_water,pouring sound,True,pouring_water,pouring_water,pouring_water,3,stable_correct

@@ -1,0 +1,10 @@
+torch==2.8.0
+torchvision==0.23.0
+pillow==13.0.0
+transformers==4.57.6
+numpy==2.2.6
+scipy==1.17.1
+accelerate==1.16.0
+soundfile==0.14.0
+librosa==0.11.0
+requests

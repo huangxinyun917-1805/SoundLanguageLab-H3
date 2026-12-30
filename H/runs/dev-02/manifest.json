@@ -1,0 +1,185 @@
+{
+  "148932": {
+    "file": "3-148932-A-34.wav",
+    "label": "can_opening",
+    "source_sha256": "8fe54b6705e8f910c96dea45cc1c49397ee5df5fb926e48ee159b10ed9e8f9f4",
+    "start": 20286,
+    "end": 30870,
+    "sha256": "b03bf780df7a89e1f770397b7961f2dba9c6a6f7895a614d51c0882b75bcc0c6",
+    "samples": 19404
+  },
+  "179836": {
+    "file": "4-179836-A-34.wav",
+    "label": "can_opening",
+    "source_sha256": "7dc5dedd346bd53cbbb38c2ae58f450dcd03fa1917f850440813b1cb5a2ca146",
+    "start": 6174,
+    "end": 87318,
+    "sha256": "6207cce87daed8d725cdb1bc5d386a6f9af928704377b5d89cfecc8012591615",
+    "samples": 89964
+  },
+  "236299": {
+    "file": "5-236299-A-34.wav",
+    "label": "can_opening",
+    "source_sha256": "a2042c3fe183862dadf1a1ae7f90bd11404d370290bf4560844927f974a9e09c",
+    "start": 0,
+    "end": 57330,
+    "sha256": "bf40bde5dee88444a654c148f77b0a0f2e1827afac5cbcd475e4b7fa70b6f0e4",
+    "samples": 66150
+  },
+  "56270": {
+    "file": "1-56270-A-29.wav",
+    "label": "drinking_sipping",
+    "source_sha256": "1b7ae0e5dbef4b0778aa3f90e31ffb5e5bf479720b459f023f0877153b61cba5",
+    "start": 8820,
+    "end": 131418,
+    "sha256": "272ca1eded5c2f7e0a17ef899429ee1a853488409afcd94cfb481d16968e7172",
+    "samples": 131418
+  },
+  "133977": {
+    "file": "3-133977-A-29.wav",
+    "label": "drinking_sipping",
+    "source_sha256": "127ab2b80563a740c639e293d477469b1bbcb00965f9684155149863a8457a9b",
+    "start": 0,
+    "end": 40572,
+    "sha256": "8537705163776a468ec9a06bfde2be1e6558875281a56b75435bacc39fe25485",
+    "samples": 49392
+  },
+  "243036": {
+    "file": "5-243036-A-29.wav",
+    "label": "drinking_sipping",
+    "source_sha256": "3bf32b15815ec8f19ee83d54fb3de34214a99d50eab422ff7e5bf0184390d2ea",
+    "start": 0,
+    "end": 127890,
+    "sha256": "1b1f6a0791b4661dfbe11d1e2fa1e954047402db85d2cc492136117dd8ee2eec",
+    "samples": 136710
+  },
+  "108451": {
+    "file": "3-108451-A-17.wav",
+    "label": "pouring_water",
+    "source_sha256": "b03020a9662624137b529ea76eb7f5074ca4fd906e1526b747b0ec305988cda1",
+    "start": 3528,
+    "end": 220500,
+    "sha256": "46088b93d3ff9c95f8a4aec8a9614254edff9517850c7ff38c4ea3b8ba10865d",
+    "samples": 225792
+  },
+  "145719": {
+    "file": "3-145719-A-17.wav",
+    "label": "pouring_water",
+    "source_sha256": "a57a362da2ccacb77a7f90389ef11de3d7b5e339885f392a4de7b997ae9512db",
+    "start": 6174,
+    "end": 220500,
+    "sha256": "abc6f89983d92fb40bb28b4bbbdf96aaf752f3a6c3445c952617cde8d853c905",
+    "samples": 223146
+  },
+  "205589": {
+    "file": "5-205589-A-17.wav",
+    "label": "pouring_water",
+    "source_sha256": "cdaf920749710c45af9e15dfc9dc87be1b330e4b3299b1cdebb9165b442912a5",
+    "start": 11466,
+    "end": 220500,
+    "sha256": "3db670ea86fcee3aaf2691936c5230304e1f7f33067d7e09a9bd2c63193270d4",
+    "samples": 217854
+  },
+  "100032": {
+    "file": "1-100032-A-0.wav",
+    "label": "dog",
+    "source_sha256": "f40a849a2375c8c63312a73dd2dd6c74007301fcc21b4be2ece29a642831e3d8",
+    "start": 98784,
+    "end": 112896,
+    "sha256": "b3b100e2d249202d482a59db309be1e1b77496704c8eb96d0f4e4e5bceada1e1",
+    "samples": 22932
+  },
+  "181132": {
+    "file": "3-181132-A-14.wav",
+    "label": "bird",
+    "source_sha256": "e454897f74f9c366242072e46a8ab4ed788419e0ff0443920bd58c46d9f8d410",
+    "start": 11025,
+    "end": 72765,
+    "sha256": "8c41800e70f7e4029c9ece3e9cd1dfd9a0be23301d6116a29f14185e0a2468d9",
+    "samples": 70560
+  },
+  "C10": {
+    "first": "148932",
+    "second": "56270",
+    "gap_samples": 11025,
+    "sha256": "6411f4b8f5032f2a1bdac0eecb5e92cb93b679499655edff214cb5d8c5d9dd39",
+    "samples": 153027
+  },
+  "C11": {
+    "first": "56270",
+    "second": "148932",
+    "gap_samples": 11025,
+    "sha256": "101a71f14537c5c66374487d7a7054e2e9bfba49a40a667656f8ba66a2390ea4",
+    "samples": 153027
+  },
+  "C20": {
+    "first": "179836",
+    "second": "243036",
+    "gap_samples": 11025,
+    "sha256": "37b8d9d55393852ffc7982ce0e0730399f2032ea65ae0f10e2bc4a78fea61f12",
+    "samples": 228879
+  },
+  "C21": {
+    "first": "243036",
+    "second": "179836",
+    "gap_samples": 11025,
+    "sha256": "13b9c4d679ae1ea1ad4d497c3bdf58d7625d2c10cd5dffdda1771c2003fc45a9",
+    "samples": 228879
+  },
+  "P10": {
+    "first": "108451",
+    "second": "56270",
+    "gap_samples": 11025,
+    "sha256": "a08ebe9e45d38c86fc691e3f080b811fbfa298e60ca340098cfe7d49afd6345c",
+    "samples": 359415
+  },
+  "P11": {
+    "first": "56270",
+    "second": "108451",
+    "gap_samples": 11025,
+    "sha256": "f05cb745c7846bd2ac8e6f5d9218eb057664dd24af3622e1385faa9da5a07204",
+    "samples": 359415
+  },
+  "P20": {
+    "first": "145719",
+    "second": "243036",
+    "gap_samples": 11025,
+    "sha256": "54416ab96a2775252a1552aa529ffaf86c026fba38db52cceab005b3e2b5f1c4",
+    "samples": 362061
+  },
+  "P21": {
+    "first": "243036",
+    "second": "145719",
+    "gap_samples": 11025,
+    "sha256": "f53b18e0190c8d3b0302f5269c9f1496ab475b2a4174d3703d2623fcdcd29f2f",
+    "samples": 362061
+  },
+  "F10": {
+    "first": "236299",
+    "second": "133977",
+    "gap_samples": 11025,
+    "sha256": "cc387d26b5b4b0de8d801a1cd17633045de53538c150492e82e7a94b2283a9a3",
+    "samples": 117747
+  },
+  "F11": {
+    "first": "133977",
+    "second": "236299",
+    "gap_samples": 11025,
+    "sha256": "236ee36a4ea42c4bbd343dc9826c5f30aee86aee95c71e3a01b592d7d2a7910e",
+    "samples": 117747
+  },
+  "N10": {
+    "first": "100032",
+    "second": "181132",
+    "gap_samples": 11025,
+    "sha256": "a5b97dc227b920ce168a9ca0483ffd9bd4e56632da7bc3ab404a7cdb70c8ab73",
+    "samples": 95697
+  },
+  "N11": {
+    "first": "181132",
+    "second": "100032",
+    "gap_samples": 11025,
+    "sha256": "9162d3a46b4d5aa0dd551d72237aaffe92681b7da522c2ed6086d2040978e823",
+    "samples": 95697
+  }
+}

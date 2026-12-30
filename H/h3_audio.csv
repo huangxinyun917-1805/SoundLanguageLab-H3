@@ -1,0 +1,9 @@
+file,truth,detected,exact_set,order_correct,dog,bird,knock,creak
+01.wav,bird,bird,True,NA,0.00019,0.98264,0.0,0.0
+02.wav,creak,,False,NA,0.00735,0.00349,0.0,0.0
+03.wav,knock,knock,True,NA,0.00085,0.00547,0.10206,0.03873
+04.wav,dog,dog,True,NA,0.92485,0.00037,0.0,0.0
+05.wav,creak knock,,False,NA,0.00735,0.00349,0.03187,0.00193
+06.wav,dog bird,dog bird,True,True,0.6454,0.9907,0.0,0.0
+07.wav,knock creak,knock,False,NA,0.00539,0.04422,0.10206,2e-05
+08.wav,bird dog,bird dog,True,True,0.70454,0.98264,0.0,0.0
